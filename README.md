@@ -173,6 +173,22 @@ Anthropic built the dual into the architecture. The leak named what was already 
 
 ---
 
+## Prior Art — What Already Exists and Why This Is Different
+
+| Existing work | Scope | Gap |
+|---|---|---|
+| [twitter/bijection](https://github.com/twitter/bijection) ⭐4.2k | Reversible type conversions in Scala/Java | Data encoding only — no strategy, music, or reasoning layer |
+| [Dual Learning: Music+Dance](https://arxiv.org/pdf/2201.11999) | Joint generative task pairs | Paired tasks only — no unified cross-domain philosophy |
+| [Code↔Summarization Duality](https://arxiv.org/pdf/1910.05923) | NLP code/comment inverse | Language tasks only — no architecture or music integration |
+| [K. Reitz: "Everything is the expression of its opposite"](https://kennethreitz.org) | Philosophy essay | No implementation, no protocol, no tooling |
+| [Yin-Yang in Software (Medium)](https://medium.com/dvt-engineering/the-ying-and-yang-in-software-development-ec070ce2561d) | Design pattern complementarity | No formal bijection algebra, no cross-domain unification |
+
+**What no existing repo does:** unify bijective mathematics + generative music + code architecture + AI reasoning + strategy optimization in a single applied, operational framework with a formalized protocol.
+
+This is not theory. It runs on a 478-song production pipeline today.
+
+---
+
 ## Claude Code Skill `/dual`
 
 ```bash
